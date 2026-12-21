@@ -7,5 +7,6 @@ pwd: để tìm link thư mục hiện tại
 # build pipeline.py
 truyền tham số vào câu lệnh để chạy
 ví dụ: print('arguments',sys.argv)
+khi tải các thư viện pyarrow muốn ngăn cách với host machine thì virtual envirnoment ra đời
 
 
